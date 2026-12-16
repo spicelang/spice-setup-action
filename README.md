@@ -34,7 +34,7 @@ steps:
   - name: Setup Spice
     uses: spicelang/spice-setup-action@v1
     with:
-      spice-version: 0.30.0 # The Spice version to setup. If omitted, the latest version will be taken
+      spice-version: 0.31.0 # The Spice version to setup. If omitted, the latest version will be taken
       
   - run: spice run example.spice
 ```
@@ -46,7 +46,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        spice: [ '0.30.0', '0.29.5' ]
+        spice: [ '0.31.0', '0.30.3' ]
     name: Setup Spice v${{ matrix.spice }}
     steps:
       - name: Checkout

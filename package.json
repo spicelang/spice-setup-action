@@ -1,6 +1,6 @@
 {
     "name": "setup-spice",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "private": true,
     "description": "Setup Spice Action",
     "type": "module",
@@ -42,7 +42,7 @@
         "jest": "^30.5.2",
         "jest-circus": "^30.5.2",
         "nock": "^15.0.7",
-        "prettier": "^3.10.2",
+        "prettier": "^3.10.3",
         "ts-jest": "^29.4.15",
         "typescript": "^6.0.3"
     }
